@@ -3,7 +3,7 @@ pytest-mpl
 requests-mock
 sphinx
 sphinx-rtd-theme==0.5.2  # sphinx-rtd/docutils issues
-docutils==0.16
+docutils==0.23.1
 sphinx-gallery
 autodocsumm
 wheel
